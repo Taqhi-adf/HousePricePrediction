@@ -3,6 +3,7 @@ Project Report:
 📌 Project Overview
 This project focuses on predicting house prices using multiple regression-based Machine Learning models. It demonstrates a complete data analytics workflow, including data cleaning, preprocessing, model building, evaluation, and comparison.
 The goal is to build accurate predictive models that can estimate house prices based on property features.
+<img width="1280" height="360" alt="image" src="https://github.com/user-attachments/assets/1593a941-a4bc-4ff8-b02b-3150c398647e" />
 
 🎯 Objective
 •	Predict house prices using historical data
@@ -21,6 +22,8 @@ Key Features:
 •	House Age
 Target Variable:
 •	Price
+<img width="1657" height="653" alt="image" src="https://github.com/user-attachments/assets/57db5594-4c89-4770-b8c4-25583e9c0774" />
+
 
 🛠️ Tools & Technologies
 •	Python
